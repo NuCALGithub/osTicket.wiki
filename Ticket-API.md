@@ -119,7 +119,7 @@ Example Response:
 ```
 ---
 ### Reopen Ticket
-`POST /api/http.php/tickets.close.json`
+`POST /api/http.php/tickets.reopen.json`
 
 Params:
 
@@ -138,5 +138,103 @@ Example Response:
     "changed": true,
     "state": "open",
     "ticket_id": 3
+}
+```
+---
+### Transfer Ticket
+`POST /api/http.php/tickets.transfer.json`
+
+Params:
+
+ticket_id: Id of ticket to be reopened. (required)\
+dept: Id of dept that ticket will transferred. (required)\
+comments: Add internal note for transferring. (optional)
+
+Example Request Body:
+```JSON
+{
+    "ticket_id": 3,
+    "dept": 1,
+    "comments":"<p>TEXT HERE<\/p>"
+}
+```
+
+Example Response:
+```JSON
+{
+    "status_code": 200,
+    "transfer": true
+}
+```
+---
+### Search Ticket
+`POST /api/http.php/tickets.search.json`
+
+Params:
+
+page: Page of the search. (optional; Default: 1)\
+limit: Maximum number of tickets in one page. (optional; Default: 25)\
+criteria: Search criteria. (optional)
+
+Least one of the params is required.
+
+Example Request Body:
+```JSON
+{
+    "page":"1",
+    "limit":"10",
+    "criteria":[
+        ["created","before","2021-08-18 00:00:00 +03"],
+        ["cdata__subject","contains","test"]
+    ]
+}
+```
+
+Example Response:
+```JSON
+{
+    "total": 2,
+    "result": [
+        {
+            "number": "886851",
+            "ticket_id": 2,
+            "source": "API",
+            "ticket_pid": null,
+            "flags": 0,
+            "created": "2021-08-05 11:15:04",
+            "cdata__subject": "Testing",
+            "isoverdue": 1,
+            "user__name": "Angry User",
+            "cdata__priority": "2",
+            "staff__firstname": null,
+            "staff__lastname": null,
+            "team__name": null,
+            "team_id": 0,
+            "2GkBZxz": 1,
+            "_thread_count": 1,
+            "_att_count": 0,
+            "assignee": "Test Staff"
+        },
+        {
+            "number": "930441",
+            "ticket_id": 3,
+            "source": "API",
+            "ticket_pid": null,
+            "flags": 0,
+            "created": "2021-08-05 11:16:56",
+            "cdata__subject": "Testing 12345",
+            "isoverdue": 0,
+            "user__name": "Angry User",
+            "cdata__priority": "2",
+            "staff__firstname": null,
+            "staff__lastname": null,
+            "team__name": null,
+            "team_id": 0,
+            "2GkBZxz": 1,
+            "_thread_count": 4,
+            "_att_count": 0,
+            "assignee": "Test Staff"
+        }
+    ]
 }
 ```
