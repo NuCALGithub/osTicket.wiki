@@ -1,3 +1,4 @@
+### Get Ticket
 `GET /api/http.php/tickets.get.json`
 
 Params:
@@ -63,5 +64,33 @@ Example Response:
             "updated": "0000-00-00 00:00:00"
         }
     ]
+}
+```
+---
+### Assign Ticket
+`POST /api/http.php/tickets.assign.json`
+
+Params:
+
+ticket_id: Id of to be assigned ticket (required)\
+staff_id: Id of assignee.\
+staffUserName: Username of assignee.\
+One of staff_id or staffUsername required.
+
+Example Request Body
+```JSON
+{
+    "ticket_id": "3",
+    "staff_id": "2"
+}
+```
+
+Example Response Body
+```JSON
+{
+    "assigned": true,
+    "ticket": "9",
+    "staff_id": 2,
+    "staff_name": "Test Staff"
 }
 ```
