@@ -94,3 +94,49 @@ Example Response Body
     "staff_name": "Test Staff"
 }
 ```
+---
+### Close Ticket
+`POST /api/http.php/tickets.close.json`
+
+Params:
+
+ticket_id: Id of ticket to be closed. (required)
+
+Example Request Body:
+```JSON
+{
+    "ticket_id": "3"
+}
+```
+
+Example Response:
+```JSON
+{
+    "changed": true,
+    "state": "closed",
+    "ticket_id": 3
+}
+```
+---
+### Reopen Ticket
+`POST /api/http.php/tickets.close.json`
+
+Params:
+
+ticket_id: Id of ticket to be reopened. (required)
+
+Example Request Body:
+```JSON
+{
+    "ticket_id": "3"
+}
+```
+
+Example Response:
+```JSON
+{
+    "changed": true,
+    "state": "open",
+    "ticket_id": 3
+}
+```
