@@ -418,7 +418,7 @@ Example Response
 
 Params:
 
-thread_id: Thread ID to take action. (required)
+thread_id: Ticket ID. (required)
 
 Example Request Body:
 ```JSON
