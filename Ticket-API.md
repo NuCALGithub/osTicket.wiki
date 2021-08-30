@@ -199,41 +199,13 @@ Example Response:
             "number": "886851",
             "ticket_id": 2,
             "source": "API",
-            "ticket_pid": null,
-            "flags": 0,
-            "created": "2021-08-05 11:15:04",
-            "cdata__subject": "Testing",
-            "isoverdue": 1,
-            "user__name": "Angry User",
-            "cdata__priority": "2",
-            "staff__firstname": null,
-            "staff__lastname": null,
-            "team__name": null,
-            "team_id": 0,
-            "2GkBZxz": 1,
-            "_thread_count": 1,
-            "_att_count": 0,
-            "assignee": "Test Staff"
+            ...
         },
         {
             "number": "930441",
             "ticket_id": 3,
             "source": "API",
-            "ticket_pid": null,
-            "flags": 0,
-            "created": "2021-08-05 11:16:56",
-            "cdata__subject": "Testing 12345",
-            "isoverdue": 0,
-            "user__name": "Angry User",
-            "cdata__priority": "2",
-            "staff__firstname": null,
-            "staff__lastname": null,
-            "team__name": null,
-            "team_id": 0,
-            "2GkBZxz": 1,
-            "_thread_count": 4,
-            "_att_count": 0,
-            "assignee": "Test Staff"
+            ...
         }
     ]
 }
@@ -267,102 +239,14 @@ Example Response
             "ticket_number": "886851",
             "subject": "Testing",
             "ticket_status": "Open",
-            "statusId": 1,
-            "priority": "normal",
-            "priorityId": 2,
-            "department": "Support",
-            "create_timestamp": "2021-08-05 11:15:04",
-            "user_name": "Angry User",
-            "user_email": "angry@user.com",
-            "user_phone": "(318) 555-8634 x123456",
-            "source": "API",
-            "due_timestamp": "2021-08-09 11:15:04",
-            "close_timestamp": null,
-            "help_topic": null,
-            "last_message_timestamp": "2021-08-05 11:15:04",
-            "last_response_timestamp": null,
-            "assigned_to": [],
-            "thread_entries": [
-                {
-                    "id": 1,
-                    "pid": 0,
-                    "thread_id": 2,
-                    "staff_id": null,
-                    "staff_name": null,
-                    "user_id": 2,
-                    "user_name": "Angry User",
-                    "type": "M",
-                    "poster": "Angry User",
-                    "editor": null,
-                    "source": "API",
-                    "title": "Testing",
-                    "body": "MESSAGE <b>HERE</b>",
-                    "message": {
-                        "body": "MESSAGE <b>HERE</b>",
-                        "type": "html",
-                        "stripped_images": [],
-                        "embedded_images": [],
-                        "options": {
-                            "strip-embedded": false,
-                            "balanced": true
-                        }
-                    },
-                    "format": "html",
-                    "created": "2021-08-05 11:15:04",
-                    "updated": "0000-00-00 00:00:00"
-                }
-            ]
+            ...
         },
         {
             "ticket_id": 3,
             "ticket_number": "930441",
             "subject": "Testing 12345",
             "ticket_status": "Open",
-            "statusId": 1,
-            "priority": "normal",
-            "priorityId": 2,
-            "department": "Support",
-            "create_timestamp": "2021-08-05 11:16:56",
-            "user_name": "Angry User",
-            "user_email": "angry@user.com",
-            "user_phone": "(318) 555-8634 x123456",
-            "source": "API",
-            "due_timestamp": "2021-08-31 17:00:00",
-            "close_timestamp": null,
-            "help_topic": "Report a Problem",
-            "last_message_timestamp": "2021-08-05 11:16:56",
-            "last_response_timestamp": null,
-            "assigned_to": [],
-            "thread_entries": [
-                {
-                    "id": 2,
-                    "pid": 0,
-                    "thread_id": 3,
-                    "staff_id": null,
-                    "staff_name": null,
-                    "user_id": 2,
-                    "user_name": "Angry User",
-                    "type": "M",
-                    "poster": "Angry User",
-                    "editor": null,
-                    "source": "API",
-                    "title": "Testing",
-                    "body": "MESSAGE <b>HERE</b>",
-                    "message": {
-                        "body": "MESSAGE <b>HERE</b>",
-                        "type": "html",
-                        "stripped_images": [],
-                        "embedded_images": [],
-                        "options": {
-                            "strip-embedded": false,
-                            "balanced": true
-                        }
-                    },
-                    "format": "html",
-                    "created": "2021-08-05 11:16:56",
-                    "updated": "0000-00-00 00:00:00"
-                }
-            ]
+            ...
         }
     ]
 }
@@ -397,51 +281,156 @@ Example Response
             "subject": "Test Subject",
             "ticket_status": "Open",
             "statusId": 1,
-            "priority": "normal",
-            "priorityId": 2,
-            "department": "Maintenance",
-            "create_timestamp": "2021-08-17 20:34:23",
-            "user_name": "Test User",
-            "user_email": "test@user.com",
-            "user_phone": "555-5555 x66",
-            "source": "Phone",
-            "due_timestamp": "2021-08-20 08:00:00",
-            "close_timestamp": null,
-            "help_topic": "Report a Problem",
-            "last_message_timestamp": "2021-08-17 20:34:23",
-            "last_response_timestamp": null,
-            "assigned_to": [],
-            "thread_entries": [
-                {
-                    "id": 49,
-                    "pid": 0,
-                    "thread_id": 38,
-                    "staff_id": null,
-                    "staff_name": null,
-                    "user_id": 3,
-                    "user_name": "Test User",
-                    "type": "M",
-                    "poster": "Test User",
-                    "editor": null,
-                    "source": "API",
-                    "title": null,
-                    "body": "<p>Test Body</p>",
-                    "message": {
-                        "body": "<p>Test Body</p>",
-                        "type": "html",
-                        "stripped_images": [],
-                        "embedded_images": [],
-                        "options": {
-                            "strip-embedded": false,
-                            "balanced": true
-                        }
-                    },
-                    "format": "html",
-                    "created": "2021-08-17 20:34:23",
-                    "updated": "0000-00-00 00:00:00"
-                }
-            ]
+            ...
         }
     ]
+}
+```
+---
+### Add Note to Tickets
+`POST /api/http.php/tickets.note.json`
+
+Params:
+
+ticket_id: Ticket ID to post note. (required)\
+staffUserName: Username of the staff that posts the note. (optional; Default: API)\
+staff_id: Staff ID that posts the note. (optional; Default: API)\
+title: Title of the note. (required)\
+note: Body of the note. (required)
+
+One of staffUserName or staff_id is sufficent to make a staff post the note.
+
+Example Request Body:
+```JSON
+{
+    "ticket_id": "3",
+    "staff_id": "2",
+    "title": "Test Title",
+    "note": "Test Note"
+}
+```
+
+Example Response
+```JSON
+{
+    "ticket_id": 3,
+    "staff_id": 2,
+    "isPosted": true,
+    "postedNote": {
+        "id": 79,
+        "pid": 0,
+        "thread_id": 3,
+        "staff_id": 2,
+        "staff_name": "Test Staff",
+        ...
+    }
+}
+```
+---
+### Reply Tickets
+`POST /api/http.php/tickets.reply.json`
+
+Params:
+
+ticket_id: Ticket ID to post note. (required)\
+staffUserName: Username of the staff that posts the note. (required)\
+staff_id: Staff ID that posts the note. (required)\
+reply-to: Specify the emails to reply. (optional; Default: all)\
+title: Title of the note. (optional)\
+response: Body of the reply. (required)\
+sigrature: Set desired signature to reply. (optional; Default: none)\
+from-email-id: Choose staff email to reply. (optional; Default: 1)
+
+One of staffUserName or staff_id is sufficent to make a staff reply the ticket.
+
+Example Request Body:
+```JSON
+{
+    "ticket_id": "3",
+    "staff_id": "2",
+    "reply-to": "all",
+    "title": "Test Title",
+    "response": "Test Response",
+    "signature": "none",
+    "from-email-id": "1"
+}
+```
+
+Example Response
+```JSON
+{
+    "ticket_id": 3,
+    "staff_id": 2,
+    "isPosted": true,
+    "postedReply": {
+        "id": 87,
+        "pid": 2,
+        "thread_id": 3,
+        "staff_id": 2,
+        ...
+    }
+}
+```
+---
+### Ticket Threads
+`POST /api/http.php/tickets.thread.json`
+
+Params:
+
+thread_id: Thread ID to take action. (required)\
+staffUserName: Username of the staff that takes the action. (required)\
+staff_id: Staff ID that takes the action. (required)\
+title: Title of the thread. (optional)\
+body: Body of the thread. (required)\
+action: Action to take (edit,resend,edit_resend,delete,getThread). (required)
+
+One of staffUserName or staff_id is sufficent to make a staff take action.
+
+Example Request Body:
+```JSON
+{
+    "thread_id": "87",
+    "staff_id": "3",
+    "title": "Test Title",
+    "body": "Test Body",
+    "action": "edit"
+}
+```
+
+Example Response
+```JSON
+{
+    "action": "edit",
+    "status": "edited",
+    "thread_id": 91,
+    "thread": {
+        "id": 91,
+        "pid": 87,
+        "thread_id": 3,
+        "staff_id": 2,
+        ...
+    }
+}
+```
+---
+### Delete Ticket
+`DELETE /api/http.php/tickets.delete.json`
+
+Params:
+
+thread_id: Thread ID to take action. (required)
+
+Example Request Body:
+```JSON
+{
+    "ticket_id": "8"
+}
+```
+
+Example Response
+```JSON
+{
+    "deleted": true,
+    "ticket_id": 8
 }
 ```
