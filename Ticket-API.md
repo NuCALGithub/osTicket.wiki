@@ -146,7 +146,7 @@ Example Response:
 
 Params:
 
-ticket_id: Id of ticket to be reopened. (required)\
+ticket_id: Id of ticket to be transferred. (required)\
 dept: Id of dept that ticket will transferred. (required)\
 comments: Add internal note for transferring. (optional)
 
