@@ -1,5 +1,5 @@
 ### Get Role
-`GET /api/http.php/role.get.json`
+`POST /api/http.php/role.get.json`
 
 Params:
 
